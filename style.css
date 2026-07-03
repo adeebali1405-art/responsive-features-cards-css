@@ -1,0 +1,104 @@
+/* Google Fonts for clean typography */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container for responsiveness */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Card Styling */
+.card {
+    background-color: #ffffff;
+    border-radius: 40px; /* Highly rounded corners as per image */
+    padding: 40px 30px;
+    width: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Icon Box */
+.icon-box {
+    background-color: #0d6efd; /* Vibrant Blue */
+    width: 70px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.icon-placeholder {
+    color: #fff;
+    font-size: 30px;
+}
+
+/* Typography */
+.card-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #111111;
+    margin-bottom: 15px;
+}
+
+.card-text {
+    font-size: 14px;
+    color: #b5b5b5; /* Light gray text */
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Divider Line */
+.divider {
+    width: 100%;
+    border: none;
+    border-top: 2px solid #111111;
+    margin-bottom: 25px;
+}
+
+/* Button */
+.btn-read-more {
+    background-color: #0d6efd;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 0;
+    width: 80%;
+    border-radius: 50px; /* Capsule shape button */
+    text-transform: lowercase;
+    transition: background-color 0.3s ease;
+}
+
+.btn-read-more:hover {
+    background-color: #0b5ed7;
+}
